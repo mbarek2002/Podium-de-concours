@@ -1,0 +1,20 @@
+{
+  "name": "podium-nird",
+  "version": "1.0.0",
+  "description": "Podium NIRD - Gamified Leaderboard for Nuit de l'Info 2025",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed"
+  },
+  "keywords": [
+    "leaderboard",
+    "hackathon",
+    "real-time",
+    "gamification"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
